@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🎂 İyi Ki Doğdun Mallika</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<div id="welcome" class="page active">
+
+<h1>🎉 Merhaba Mallika! 🎉</h1>
+
+<p>Sana küçük bir doğum günü testi hazırladım.</p>
+
+<p>Hazırsan başlayalım. 😄</p>
+
+<button onclick="nextPage(1)">Başla</button>
+
+</div>
+
+<div id="page1" class="page">
+
+<h2>1. Soru</h2>
+
+<p>Kız mısın?</p>
+
+<button onclick="wrong()">Evet</button>
+
+<button onclick="nextPage(2)">Hayır</button>
+
+</div>
+
+<div id="page2" class="page">
+
+<h2>2. Soru</h2>
+
+<p>Doğum günüm ne zaman?</p>
+
+<button onclick="wrong()">17 Mart</button>
+
+<button onclick="wrong()">22 Temmuz</button>
+
+<button onclick="nextPage(3)">9 Aralık</button>
+
+<button onclick="wrong()">5 Ekim</button>
+
+</div>
+
+<div id="page3" class="page">
+
+<h2>3. Soru</h2>
+
+<p>Sence hangisi?</p>
+
+<button onclick="wrong()">Gotik</button>
+
+<button onclick="wrong()">Esmer</button>
+
+<button onclick="nextPage(4)">Zenci</button>
+
+<button onclick="wrong()">Akyazlı</button>
+
+</div>
+
+<div id="page4" class="page">
+
+<h2>4. Soru</h2>
+
+<p>2 + 2 = ?</p>
+
+<button onclick="wrong()">A) 3</button>
+
+<button onclick="nextPage(5)">B) 4</button>
+
+<button onclick="wrong()">C) 5</button>
+
+<button onclick="wrong()">D) 22</button>
+
+</div>
+
+<div id="page5" class="page">
+
+<h2>5. Soru</h2>
+
+<p>Mehlika mal mı?</p>
+
+<button onclick="nextPage(6)">Evet</button>
+
+<button onclick="wrong()">Hayır</button>
+
+</div>
+
+<div id="page6" class="page">
+
+<h2>6. Soru</h2>
+
+<p>En büyük oç kim?</p>
+
+<button onclick="wrong()">A) Mehlika</button>
+
+<button onclick="wrong()">B) Mallika</button>
+
+<button onclick="wrong()">C) Obezlika</button>
+
+<button onclick="finish()">D) Oçlika</button>
+
+</div>
+
+<div id="finish" class="page">
+
+<h1>🎉 İYİ Kİ DOĞDUN MALLIKA 🎉</h1>
+
+<p>
+Nie doğdun ölsene şaka, iyiki doğdun nice!
+Bol bol zencili, daha az mallıklı yıllar.
+Obezlika bacımsu 💛
+</p>
+
+<div id="gallery">
+
+<img src="images/1.png" alt="Fotoğraf 1" class="gallery-side">
+
+<img src="images/2.png" alt="Mallika" class="gallery-center">
+
+<img src="images/3.png" alt="Fotoğraf 3" class="gallery-side">
+
+</div>
+
+<audio id="music" controls preload="auto">
+
+<source src="muzik.mp3" type="audio/mpeg">
+
+</audio>
+
+<p class="madeby">
+Made by Baran 💛
+</p>
+
+</div>
+
+</div>
+
+<audio id="error-sound" preload="auto">
+
+<source src="yanlis.mp3" type="audio/mpeg">
+
+</audio>
+
+<div id="wrong-toast" class="wrong-toast">❌ Yanlış!</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
